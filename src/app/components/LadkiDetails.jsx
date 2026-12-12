@@ -27,7 +27,7 @@ Burad
           (D/o Smt. Sunita & Praveen Burad)
         </p>
    <p className="text-[#B35800] font-cormorant-garamond text-center md:text-3xl text-[24px] lg:text-[36px] leading-tight font-medium py-4">
-            With
+            Weds
           </p>
         <h2 className="text-[#B35800] great-vibes-regular text-center text-[38px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
           Shubham Sa
