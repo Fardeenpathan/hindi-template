@@ -52,7 +52,7 @@ Burad
         {/* <Wardrobe /> */}
         <PhotoGallery />
         <LadkiWeather />
-        <Venue />
+        {/* <Venue /> */}
       </div>
     </div>
   );
