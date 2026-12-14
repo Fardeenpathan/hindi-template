@@ -55,7 +55,7 @@ export default function LadkiEvents() {
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />
         <h2 className="text-[#B35800] font-cormorant-garamond text-[28px] md:text-2xl lg:text-[50px] mt-4">
-          Ghraitpan
+          Ghritpan
         </h2>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
           9:15 am onwards
@@ -103,12 +103,12 @@ export default function LadkiEvents() {
 
       <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
         <img
-          src="/assets/batashi.webp"
+          src="/assets/battisi.webp"
           alt="Wedding Logo"
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />
         <h2 className="text-[#B35800] font-cormorant-garamond text-[28px] md:text-2xl lg:text-[50px] mt-4">
-          Batashi
+          Battisi
         </h2>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
           3:15 pm onwards
@@ -175,7 +175,7 @@ export default function LadkiEvents() {
 
       <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
         <img
-          src="/assets/bira.webp"
+          src="/assets/mayra.webp"
           alt="Wedding Logo"
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />
@@ -201,7 +201,7 @@ export default function LadkiEvents() {
 
       <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
         <img
-          src="/assets/barat_swagat.webp"
+          src="/assets/swagat.webp"
           alt="Wedding Logo"
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />

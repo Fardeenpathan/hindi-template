@@ -10,6 +10,35 @@ export default function LadkiWeather() {
     >
     
 
+
+   <div
+        className="w-full max-w-xl rounded-3xl bg-gradient-to-br from-[#8c1212] to-[#5c0505]
+        border border-[#a8641a]/60 px-6 py-10 text-center shadow-[0_20px_50px_rgba(0,0,0,0.25)]"
+      >
+        
+
+    
+
+       
+        <p className="text-[16px] tracking-[0.3em] uppercase text-[#d4a63c] font-semibold mt-2">
+          Samdhi Parivar
+        </p>
+
+        <div className="mt-2 space-y-2">
+          <p className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif">
+          Shri Mahendrachand Sa Bhandari, Sanjay Sa, Dhamendra Sa, Devandar Sa, Jitendra Sa,
+Hitendra Sa, Deepak Sa, Shekhar Sa, Pranay Sa, Divyam Sa, Nikshit Sa, Ishaan Sa, Ronit Sa,
+Hridaay Sa & Entire Bhandari Family
+(Falna & Mumbai)
+          </p>
+        </div>
+
+       
+        
+      </div>
+
+
+
       {/* Special request card */}
        <div
         className="w-full max-w-xl rounded-3xl bg-gradient-to-br from-[#8c1212] to-[#5c0505]
