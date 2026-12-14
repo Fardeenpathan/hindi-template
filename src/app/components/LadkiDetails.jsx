@@ -24,7 +24,7 @@ Burad
         </h2>
         
         <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-          (D/o Smt. Sunita & Praveen Burad)
+          (Daughter of Smt. Sunita & Shri Praveen Burad)
         </p>
    <p className="text-[#B35800] font-cormorant-garamond text-center md:text-3xl text-[24px] lg:text-[36px] leading-tight font-medium py-4">
             Weds
@@ -37,7 +37,7 @@ Burad
           (Grandson of Late. Rukmanidevi Bahadurchandsa Bhandari)
         </p>
         <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-         (Son Of Late Smt. Rajshree Ji / Smt. Deepa Ji Devendra Sa Bhandari)
+         (Son of Late Smt. Rajshree Ji / Smt. Deepa Ji Devendra Sa Bhandari)
         </p>
 
         <ScratchText onReveal={() => setRevealed(true)} />
