@@ -4,7 +4,7 @@ import ScratchText from "../components/ScratchText";
 import MarriageCountdown from "../components/MarriageCountdown";
 import LadkiEvents from "../components/LadkiEvents";
 // import Wardrobe from "../components/Wardrobe";
-import PhotoGallery from "../components/PhotoGallery";
+// import PhotoGallery from "../components/PhotoGallery";
 import Venue from "../components/Venues";
 import LadkiWeather from "../components/LadkiWeather";
 
@@ -50,7 +50,7 @@ export default function LadkiDetails() {
         <LadkiEvents />
          <Venue />
         {/* <Wardrobe /> */}
-        <PhotoGallery />
+        {/* <PhotoGallery /> */}
         <LadkiWeather />
        
       </div>
