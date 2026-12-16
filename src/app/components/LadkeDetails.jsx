@@ -13,7 +13,7 @@ export default function LadkeDetails() {
 
   return (
     <div className="mx-auto w-full max-w-4xl text-center md:p-2">
-      
+
       <p className="text-[17px] md:text-2xl text-[#B35800] font-hindi-serif leading-relaxed">
         हम आपको शुभ विवाह के पावन अवसर पर सस्नेह आमंत्रित करते हैं
       </p>
@@ -27,7 +27,7 @@ export default function LadkeDetails() {
           />
         </div>
         <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
-          (पौत्र — स्वर्गीय महावीर प्रसाद धानुका एवं स्वर्गीय कृष्णा देवी धानुका)
+          (पुत्र — स्वर्गीय महावीर प्रसाद धानुका एवं स्वर्गीय कृष्णा देवी धानुका)
         </p>
         <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
           (सुपुत्र — श्री सुरेश धानुका एवं श्रीमती ज्योति धानुका)
@@ -52,17 +52,17 @@ export default function LadkeDetails() {
 
         <ScratchText onReveal={() => setRevealed(true)} />
 
-       {revealed && (
-  <div className="countdown-fade-in">
-    <MarriageCountdown />
-  </div>
-)}
+        {revealed && (
+          <div className="countdown-fade-in">
+            <MarriageCountdown />
+          </div>
+        )}
 
         <Events />
         <Wardrobe />
         <PhotoGallery />
         <Weather />
-        <Venue/>
+        <Venue />
       </div>
     </div>
   );

@@ -30,7 +30,7 @@ export const metadata = {
   },
 
   other: {
-    "og:image:secure_url": "https://hhindi-template.vercel.app/og.jpg",
+    "og:image:secure_url": "https://hindi-template.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 };

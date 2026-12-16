@@ -11,6 +11,7 @@ import LadkiWeather from "../components/LadkiWeather";
 export default function LadkiDetails() {
   const [revealed, setRevealed] = useState(false);
 
+  
   return (
     <div className="mx-auto w-full max-w-4xl text-center md:p-2">
       <p className="text-[17px] md:text-2xl text-[#B35800] font-hindi-serif leading-relaxed">
