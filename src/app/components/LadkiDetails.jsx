@@ -14,7 +14,7 @@ export default function LadkiDetails() {
   return (
     <div className="mx-auto w-full max-w-4xl text-center md:p-2">
       <p className="text-[17px] md:text-2xl text-[#B35800] font-hindi-serif leading-relaxed">
-        स्वर्गीय श्रीमती कमला देवी जी एवं स्वर्गीय श्री शेषमल सा बुराड़ के दिव्य आशीर्वाद से (पौत्री)
+        स्वर्गीय श्रीमती कमला देवी जी एवं स्वर्गीय श्री शेषमल सा बुराड़ के दिव्य आशीर्वाद से (पुत्री)
       </p>
 
       <div className="mt-8 text-center">
@@ -25,7 +25,7 @@ export default function LadkiDetails() {
             className="h-[78px] sm:h-[92px] md:h-[110px] w-auto object-contain"
           />
         </div>
-        
+
         <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
           (सुपुत्री — श्रीमती सुनीता एवं श्री प्रवीण बुराड़)
         </p>
@@ -41,7 +41,7 @@ export default function LadkiDetails() {
         </div>
 
         <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
-          (पौत्र — स्वर्गीय श्रीमती रुक्मणीदेवी बहादुरचंदसा भंडारी)
+          (पुत्र — स्वर्गीय श्रीमती रुक्मणीदेवी बहादुरचंदसा भंडारी)
         </p>
         <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
           (सुपुत्र — स्वर्गीय श्रीमती राजश्री जी / श्रीमती दीपा जी एवं देवेंद्र सा भंडारी)
@@ -56,11 +56,11 @@ export default function LadkiDetails() {
         )}
 
         <LadkiEvents />
-         <Venue />
+        <Venue />
         {/* <Wardrobe /> */}
         {/* <PhotoGallery /> */}
         <LadkiWeather />
-       
+
       </div>
     </div>
   );
