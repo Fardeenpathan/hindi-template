@@ -63,7 +63,7 @@ export default function Home() {
 
       <audio ref={audioRef} src="/assets/song.mp3" loop preload="auto" playsInline />
 
-      <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+      <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-hindi-body dark:bg-black">
         <IntroVideo />
         <HeroSection />
       </div>

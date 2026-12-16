@@ -1,8 +1,10 @@
 
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
+
+const emptySubscribe = () => () => {};
 
 const cover = "/assets/door.png";
 
@@ -20,14 +22,13 @@ export default function Wardrobe() {
   const [active, setActive] = useState(0);
   const [isDesktop, setIsDesktop] = useState(false);
   const [selectedImage, setSelectedImage] = useState(null);
-  const [mounted, setMounted] = useState(false);
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
 
   const touchStartX = useRef(null);
-
-  // Ensure document.body is available before using a portal
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   // Responsive slider
   useEffect(() => {
@@ -130,12 +131,12 @@ export default function Wardrobe() {
     >
       {/* Heading */}
       <div className="mt-20 flex flex-col items-center justify-center lg:mt-40">
-        <h2 className="mt-2 text-center font-cormorant-garamond font-semibold leading-tight text-[30px] text-[#B35800] md:text-5xl lg:text-[80px]">
-          Wardrobe Guide
+        <h2 className="mt-2 text-center font-hindi-calligraphy font-normal leading-normal text-[32px] text-[#B35800] md:text-5xl lg:text-[74px] py-1">
+          परिधान गाइड
         </h2>
 
-        <p className="font-cormorant-garamond text-[16px] text-[#B35800] md:text-2xl">
-          Let’s help you pack for the wedding
+        <p className="font-hindi-serif text-[16px] text-[#B35800] md:text-2xl mt-2">
+          शादी के कार्यक्रमों के लिए कपड़ों के सुझाव
         </p>
       </div>
 
@@ -145,18 +146,18 @@ export default function Wardrobe() {
           <button
             type="button"
             onClick={() => setIsOpen(true)}
-            aria-label="Open Wardrobe Guide"
+            aria-label="परिधान गाइड खोलें"
             className="group relative h-[420px] w-[300px] cursor-pointer md:h-[520px] md:w-[380px]"
           >
             <img
               src={cover}
-              alt="Wardrobe Guide"
+              alt="परिधान गाइड"
               className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
             />
 
             <div className="absolute inset-0 z-10 flex items-center justify-center rounded-2xl bg-black/10 transition-opacity duration-300 lg:opacity-0 lg:group-hover:opacity-100">
-              <span className="rounded-full bg-white/90 px-5 py-2 font-cormorant-garamond text-xl text-[#BC610A] shadow-md transition-transform duration-300 group-hover:scale-105">
-                Click to open
+              <span className="rounded-full bg-white/90 px-5 py-2 font-hindi-serif text-lg text-[#BC610A] shadow-md transition-transform duration-300 group-hover:scale-105">
+                खोलने के लिए टैप करें
               </span>
             </div>
           </button>

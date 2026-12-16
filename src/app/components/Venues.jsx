@@ -2,13 +2,10 @@
 
 const venues = [
   {
-    title: "Green Paradise",
-    place: "Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436",
-   
+    title: "ग्रीन पैराडाइज़",
+    place: "परूजन गाँव, मरोली-उभराट रोड, परूजन, गुजरात 396436",
     link: "https://maps.app.goo.gl/UV5wyMDMS98VNZvf6",
   },
-
-
 ];
 
 export default function Venues() {
@@ -17,10 +14,10 @@ export default function Venues() {
     <section id="venue" className="w-full scroll-mt-6 px-4 md:px-10 py-20 flex flex-col items-center">
       {/* Heading */}
       <h2
-        className="text-[#B35800] font-cormorant-garamond text-center
-            md:text-5xl text-[30px] lg:text-[80px] leading-tight mt-2 font-semibold"
+        className="text-[#B35800] font-hindi-calligraphy text-center
+            md:text-5xl text-[32px] lg:text-[74px] leading-normal mt-2 font-normal py-1"
       >
-        The Venue
+        विवाह स्थल
       </h2>
 
       {/* Pin icon */}
@@ -36,25 +33,22 @@ export default function Venues() {
       <div className="mt-4 w-full max-w-4xl grid grid-cols-1 md:grid-cols-1 gap-6 md:gap-8">
         {venues.map((v) => (
           <div key={v.title} className="flex flex-col items-center text-center">
-           
-
-            <h3 className="mt-2 text-xl text-[#B35800] font-serif font-semibold">
+            <h3 className="mt-2 text-2xl md:text-3xl text-[#B35800] font-hindi-calligraphy font-normal leading-normal">
               {v.title}
             </h3>
-<h3 className="mt-4 text-[15px] md:text-xl text-[#B35800] font-serif">
+            <h3 className="mt-4 text-[15px] md:text-xl text-[#B35800] font-hindi-body leading-relaxed">
               {v.place}
             </h3>
-          
 
             <a
               href={v.link}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 w-full rounded-full border border-[#c9a45c] bg-[#f3e4c8]/70
-              py-3 text-sm text-[#B35800] font-serif
+              py-3 text-base text-[#B35800] font-hindi-serif font-medium
               hover:bg-[#B35800] hover:text-white transition-colors"
             >
-              Tap for location
+              लोकेशन देखने के लिए टैप करें
             </a>
           </div>
         ))}

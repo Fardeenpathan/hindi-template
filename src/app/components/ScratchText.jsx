@@ -71,11 +71,14 @@ export default function ScratchText({ onReveal }) {
       ctx.strokeRect(0.5, 0.5, width - 1, height - 1);
 
       // Text
+      const bodyFont =
+        getComputedStyle(document.body).fontFamily ||
+        '"Noto Serif Devanagari", serif';
       ctx.fillStyle = "#ffffff";
-      ctx.font = "bold 20px Georgia";
+      ctx.font = `600 18px ${bodyFont}`;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.fillText("✨ Scratch to Reveal ✨", width / 2, height / 2);
+      ctx.fillText("✨ तारीख देखने के लिए स्क्रैच करें ✨", width / 2, height / 2);
 
       ctx.globalCompositeOperation = "destination-out";
     };
@@ -84,6 +87,13 @@ export default function ScratchText({ onReveal }) {
 
     let drawing = false;
     let completed = false;
+    let hasScratched = false;
+
+    document.fonts?.ready?.then(() => {
+      if (!completed && !hasScratched) {
+        drawLayer();
+      }
+    });
 
     let lastX = 0;
     let lastY = 0;
@@ -242,6 +252,7 @@ export default function ScratchText({ onReveal }) {
       if (completed) return;
 
       drawing = true;
+      hasScratched = true;
 
       const pos = getPos(e);
 
@@ -298,17 +309,15 @@ export default function ScratchText({ onReveal }) {
     >
       {/* Hidden Text */}
       <div
-        className="absolute inset-0 flex items-center justify-center border bg-white rounded-[12px]"
+        className="absolute inset-0 flex items-center justify-center border bg-white rounded-[12px] font-hindi-calligraphy"
         style={{
           color: "#B35800",
-          fontFamily: "EB Garamond, serif",
-          fontWeight: 600,
-          fontSize: "30px",
-          letterSpacing: ".5px",
+          fontWeight: 400,
+          fontSize: "28px",
           textShadow: "0 1px 6px rgba(255,215,0,.35)",
         }}
       >
-       2<sup className="text-[16px] mr-2">nd </sup> February 2027
+        2 फरवरी 2027
       </div>
 
       <canvas

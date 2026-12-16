@@ -63,16 +63,16 @@ export default function PhotoGallery() {
     >
       {/* Heading */}
       <div className="flex flex-col justify-center mt-10 lg:mt-20 items-center">
-        <p className="md:text-2xl text-[16px] text-[#BC610A] font-cormorant-garamond">
-          Our Little Album
+        <p className="md:text-2xl text-[16px] text-[#BC610A] font-hindi-serif">
+          हमारी प्यारी यादें
         </p>
 
         <h2
-          className="text-[#BC610A] font-cormorant-garamond text-center
-          md:text-5xl text-[30px] lg:text-[80px]
-          leading-tight mt-2 font-semibold"
+          className="text-[#BC610A] font-hindi-calligraphy text-center
+          md:text-5xl text-[32px] lg:text-[74px]
+          leading-normal mt-2 font-normal py-1"
         >
-          Photo Gallery
+          फ़ोटो गैलरी
         </h2>
       </div>
 
@@ -85,7 +85,7 @@ export default function PhotoGallery() {
             type="button"
             onClick={handlePrevious}
             disabled={flipped === 0}
-            aria-label="Previous page"
+            aria-label="पिछला पृष्ठ"
             className="absolute left-0 top-1/2 -translate-y-1/2 z-[200]
 flex items-center justify-center
 w-10 h-10 md:w-11 md:h-11
@@ -185,7 +185,7 @@ disabled:opacity-40 disabled:cursor-not-allowed"
             type="button"
             onClick={handleNext}
             disabled={flipped === N - 1}
-            aria-label="Next page"
+            aria-label="अगला पृष्ठ"
             className="absolute right-0 top-1/2 -translate-y-1/2 z-[200]
 flex items-center justify-center
 w-10 h-10 md:w-11 md:h-11

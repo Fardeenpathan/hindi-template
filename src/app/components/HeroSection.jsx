@@ -52,7 +52,7 @@ export default function HeroSection() {
         <div className=" flex justify-center md:mt-8">
           <img
             src="/assets/ganes.png"
-            alt="Shree Ganesh"
+            alt="श्री गणेशाय नमः"
             className="w-[70px] sm:w-[65px] md:w-[150px]"
           />
         </div>
@@ -61,7 +61,7 @@ export default function HeroSection() {
         <div className="mt-14 flex flex-col items-center text-center md:mt-10">
           <img
             src="/assets/logo.png"
-            alt="Wedding Logo"
+            alt="शुभ विवाह प्रतीक"
             className="w-[200px] sm:w-[200px] md:w-[240px]"
           />
 
@@ -73,7 +73,7 @@ export default function HeroSection() {
         {/* ================= CHOOSE TEXT ================= */}
         {/* <div className="mt-14 text-center sm:mt-16 md:mt-20">
           <p className="text-[16px] text-[#B35800] md:text-xl font-cormorant-garamond">
-            PLEASE CHOOSE ONE TO CONTINUE
+            कृपया आगे बढ़ने के लिए एक चुनें
           </p>
         </div> */}
 
@@ -104,7 +104,7 @@ export default function HeroSection() {
                   });
                 }}
                 className="flex flex-col items-center gap-2 text-[#BE0D1E]"
-                aria-label="Scroll down to explore"
+                aria-label="नीचे स्क्रॉल करें"
               >
                 <span className="flex h-16 w-6 items-center justify-center rounded-full border-2 border-[#BE0D1E] bg-[#FFF8EB]/80">
                   <svg
@@ -122,8 +122,8 @@ export default function HeroSection() {
                   </svg>
                 </span>
 
-                <span className="animate-pulse text-[11px] tracking-[2px] font-cormorant-garamond font-bold">
-                  SCROLL <br /> DOWN
+                <span className="animate-pulse text-[11px] font-hindi-serif font-bold text-center leading-snug">
+                  नीचे <br /> स्क्रॉल करें
                 </span>
               </button>
             </div>

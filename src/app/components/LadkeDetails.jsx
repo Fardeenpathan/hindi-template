@@ -14,34 +14,32 @@ export default function LadkeDetails() {
   return (
     <div className="mx-auto w-full max-w-4xl text-center md:p-2">
       
-      <p className="text-[17px] md:text-2xl text-[#B35800] font-cormorant-garamond">
-        We cordially invite you to the wedding ceremony of
+      <p className="text-[17px] md:text-2xl text-[#B35800] font-hindi-serif leading-relaxed">
+        हम आपको शुभ विवाह के पावन अवसर पर सस्नेह आमंत्रित करते हैं
       </p>
 
       <div className="mt-8 text-center">
-        <h2 className="text-[#B35800] great-vibes-regular text-center mt-14 md:text-4xl text-[38px] lg:text-[60px] leading-tight font-bold">
-          Shubham Sa
+        <h2 className="text-[#B35800] font-hindi-calligraphy text-center mt-14 md:text-5xl text-[38px] lg:text-[62px] leading-normal font-normal py-1">
+          शुभम सा
         </h2>
-<p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl text-[16px]">
-          (GrandSon of Late Mahavir Prasad Dhanuka & Late Krishna Devi Dhanuka)
+        <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
+          (पौत्र — स्वर्गीय महावीर प्रसाद धानुका एवं स्वर्गीय कृष्णा देवी धानुका)
         </p>
-        <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-          (S/o Shri Suresh Dhanuka & Smt. Jyoti Dhanuka)
+        <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
+          (सुपुत्र — श्री सुरेश धानुका एवं श्रीमती ज्योति धानुका)
         </p>
-         
 
-        <h2 className="text-[#B35800] great-vibes-regular text-center text-[38px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
-          <span className="text-[#B35800] font-cormorant-garamond text-center md:text-3xl text-[28px] lg:text-[36px] leading-tight font-medium">
-            Weds
-          </span>
-          <br />
-          Hemanshi (Charmi)
-        </h2>
-<p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl text-[16px]">
-          (GrandDaughter of Late Ramniklal Maniklal Sanghvi & Smt. Vijaya Ben Sanghvi)
+        <p className="text-[#B35800] font-hindi-calligraphy text-center md:text-3xl text-[26px] lg:text-[38px] leading-normal font-normal py-4">
+          संग
         </p>
-        <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-           (D/o Shri Hitesh Sanghvi & Smt. Rashmi Sanghvi)
+        <h2 className="text-[#B35800] font-hindi-calligraphy text-center text-[38px] sm:text-6xl lg:text-[62px] leading-normal font-normal py-1">
+          हेमांशी (चारमी)
+        </h2>
+        <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
+          (पौत्री — स्वर्गीय रमणिकलाल मणिकलाल संघवी एवं श्रीमती विजया बेन संघवी)
+        </p>
+        <p className="text-[#B35800] font-hindi-body lg:text-[26px] md:text-2xl mt-2 text-[16px] leading-relaxed">
+          (सुपुत्री — श्री हितेश संघवी एवं श्रीमती रश्मि संघवी)
         </p>
 
         <ScratchText onReveal={() => setRevealed(true)} />

@@ -1,6 +1,13 @@
 "use client";
 
-import { useMemo } from "react";
+import { useEffect, useState } from "react";
+
+interface PetalValues {
+  duration: number;
+  delay: number;
+  scale: number;
+  rotate: number;
+}
 
 export default function FloatingPetal({
   className,
@@ -9,13 +16,13 @@ export default function FloatingPetal({
   className?: string;
   style?: React.CSSProperties;
 }) {
+  const [petalValues, setPetalValues] = useState<PetalValues | null>(null);
 
-  const petalValues = useMemo(() => {
-
-    const isDesktop = typeof window !== "undefined" && window.innerWidth >= 1024;
+  useEffect(() => {
+    const isDesktop = window.innerWidth >= 1024;
 
     const duration = isDesktop
-      ? 40 + Math.random() * 30   // longer for desktop
+      ? 40 + Math.random() * 30 // longer for desktop
       : 20 + Math.random() * 15;
 
     const delay = Math.random() * 10;
@@ -27,10 +34,14 @@ export default function FloatingPetal({
 
     const rotate = Math.random() * 360;
 
-    return { duration, delay, scale, rotate };
+    const frameId = window.requestAnimationFrame(() => {
+      setPetalValues({ duration, delay, scale, rotate });
+    });
 
+    return () => window.cancelAnimationFrame(frameId);
   }, []);
 
+  if (!petalValues) return null;
 
   return (
     <img

@@ -1,24 +1,14 @@
 import DisableInspect from "../app/components/DisableInspect";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-
-export const metadata= {
+export const metadata = {
   metadataBase: new URL("https://hemanshiandshubham1.vercel.app/"),
+  title: "हेमांशी (चारमी) संग शुभम सा | शुभ विवाह निमंत्रण",
+  description: "शुभ विवाह के पावन अवसर पर सपरिवार पधारने का स्नेहभरा आमंत्रण। 1, 2 एवं 3 फरवरी 2027",
 
   openGraph: {
-    title: "Hemanshi (Charmi) & Shubham Sa",
-    description: "Join as they begin their forever. 1, 2 & 3 February, 2027",
+    title: "हेमांशी (चारमी) संग शुभम सा",
+    description: "शुभ विवाह के पावन अवसर पर सपरिवार पधारने का स्नेहभरा आमंत्रण। 1, 2 एवं 3 फरवरी 2027",
     url: "https://hemanshiandshubham1.vercel.app/",
     siteName: "InviteArc",
     images: [
@@ -26,21 +16,20 @@ export const metadata= {
         url: "/og.jpg",
         width: 1200,
         height: 630,
-        alt: "Hemanshi (Charmi) & Shubham Sa",
-      }, 
+        alt: "हेमांशी (चारमी) संग शुभम सा",
+      },
     ],
     type: "website",
   },
 
-
   twitter: {
     card: "summary_large_image",
-    title: "Hemanshi (Charmi) & Shubham Sa",
-    description: "Join as they begin their forever. 1, 2 & 3 February, 2027",
+    title: "हेमांशी (चारमी) संग शुभम सा",
+    description: "शुभ विवाह के पावन अवसर पर सपरिवार पधारने का स्नेहभरा आमंत्रण। 1, 2 एवं 3 फरवरी 2027",
     images: ["/og.jpg"],
   },
 
- other: {
+  other: {
     "og:image:secure_url": "https://hemanshiandshubham1.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
@@ -54,16 +43,13 @@ export const viewport = {
   viewportFit: "cover",
 };
 
-
 export default function RootLayout({
   children,
 }) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-
-        <DisableInspect /> 
+    <html lang="hi">
+      <body className="font-hindi-body antialiased">
+        <DisableInspect />
         {children}
       </body>
     </html>
