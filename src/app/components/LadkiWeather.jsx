@@ -1,4 +1,5 @@
 "use client";
+import { FaWhatsapp } from "react-icons/fa";
 
 const requestNames = [
   "Sushila- Rajkumar Burad",
@@ -23,7 +24,7 @@ export default function LadkiWeather() {
         </p>
 
         <div className="mt-2 space-y-2">
-          <p className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif">
+          <p className="text-[14px] md:text-2xl text-[#f6e6dc]">
             Shri Mahendrachand Sa Bhandari, Sanjay Sa, Dhamendra Sa, Devandar
             Sa, Jitendra Sa, Hitendra Sa, Deepak Sa, Shekhar Sa, Pranay Sa,
             Divyam Sa, Nikshit Sa, Ishaan Sa, Ronit Sa, Hridaay Sa & Entire
@@ -41,11 +42,11 @@ export default function LadkiWeather() {
           Warm Regards,
         </p>
 
-        <div className="mt-4 space-y-2">
+        <div className="mt-4 space-y-.5">
           {requestNames.map((name) => (
             <p
               key={name}
-              className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif"
+              className="text-[15px] md:text-2xl text-[#f6e6dc]"
             >
               {name}
             </p>
@@ -58,13 +59,32 @@ export default function LadkiWeather() {
         </p>
 
         <div className="mt-2 space-y-2">
-          <p className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif">
-            Praveen Burad - +91 9820141726 / +91 8928141995
+          <p className="text-[14px] md:text-2xl text-[#f6e6dc] ">
+            Praveen Burad -{" "}
+            <a
+              href="https://wa.me/919820141726"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 rounded-lg underline"
+            >
+              <FaWhatsapp size={16} className="text-[#f6e6dc]" />
+              +91 9820141726
+            </a>
+            / +91 8928141995
             <br />
             Kiran Jain - +91 8156010265 / +91 8780201122 <br />
             Laxman Nahar - +91 9962122297
             <br />
-            Daksh Burad- +91 99874 51470
+            Daksh Burad- {" "}
+            <a
+              href="https://wa.me/919987451470"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 rounded-lg underline"
+            >
+              <FaWhatsapp size={16} className="text-[#f6e6dc]" />
+              +91 99874 51470
+            </a>
           </p>
         </div>
       </div>

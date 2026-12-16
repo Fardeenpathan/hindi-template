@@ -35,11 +35,11 @@ export default function LadkiEvents() {
           7:15 am onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          {/* Venue:- Green Paradise <br /> */}
+          Bungalow No 249, Green Paradise, <br/>Maroli Gujarat
         </p>
         <a
-          href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
+          href="https://maps.app.goo.gl/dfDUKECHeFs1nyeF6"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#B35800] font-cormorant-garamond text-[15px] md:text-base underline"
@@ -50,7 +50,7 @@ export default function LadkiEvents() {
 
       <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
         <img
-          src="/assets/ghraitpan.webp"
+          src="/assets/gritpan.webp"
           alt="Wedding Logo"
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />
@@ -62,8 +62,8 @@ export default function LadkiEvents() {
         </p>
 
       <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          {/* Venue:- Green Paradise <br /> */}
+         Bungalow No 249, Green Paradise, <br/>Maroli Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
@@ -88,8 +88,8 @@ export default function LadkiEvents() {
           12:00 pm onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          {/* Venue:- Green Paradise <br /> */}
+           Platinum Haldi Ground, Green Paradise, <br/> Maroli, Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
@@ -114,8 +114,8 @@ export default function LadkiEvents() {
           3:15 pm onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          {/* Venue:- Green Paradise <br /> */}
+          AC Banquet Hall Club House, Green Paradise, Maroli, Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
@@ -140,8 +140,8 @@ export default function LadkiEvents() {
           6:30 pm onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          {/* Venue:- Green Paradise <br /> */}
+          Platinum Main Ground, Green Paradise,<br/> Maroli, Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
@@ -186,8 +186,9 @@ export default function LadkiEvents() {
           10: 00 am onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          {/* Venue:- Green Paradise <br />
+          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436 */}
+          Platinum Haldi Ground, Green Paradise, <br/>Maroli, Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
@@ -238,8 +239,7 @@ export default function LadkiEvents() {
           5:15 pm onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          Platinum Haldi Ground, Green Paradise, <br/>Maroli, Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
@@ -264,8 +264,7 @@ export default function LadkiEvents() {
           8:30 pm onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          Platinum Main Ground, Green Paradise,<br/> Maroli, Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"
@@ -296,8 +295,7 @@ export default function LadkiEvents() {
           10:15 am onwards
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          Venue:- Green Paradise <br />
-          Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436
+          Bungalow No 249, Green Paradise,<br/> Maroli Gujarat
         </p>
         <a
           href="https://maps.app.goo.gl/hxkjGR67qJwWhvvi7"

@@ -49,10 +49,11 @@ Burad
         )}
 
         <LadkiEvents />
+         <Venue />
         {/* <Wardrobe /> */}
         <PhotoGallery />
         <LadkiWeather />
-        {/* <Venue /> */}
+       
       </div>
     </div>
   );

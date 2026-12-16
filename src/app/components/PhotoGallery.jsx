@@ -62,7 +62,7 @@ export default function PhotoGallery() {
       className="w-full scroll-mt-6 overflow-x-clip"
     >
       {/* Heading */}
-      <div className="flex flex-col justify-center mt-20 lg:mt-20 items-center">
+      <div className="flex flex-col justify-center mt-10 lg:mt-20 items-center">
         <p className="md:text-2xl text-[16px] text-[#BC610A] font-cormorant-garamond">
           Our Little Album
         </p>
